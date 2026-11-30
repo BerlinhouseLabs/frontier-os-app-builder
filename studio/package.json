@@ -31,7 +31,7 @@
     "@xterm/xterm": "^6.0.0",
     "chokidar": "^6.0.0",
     "gray-matter": "^4.0.3",
-    "node-pty": "^1.2.0-beta.12",
+    "node-pty": "^1.2.0-beta.18",
     "open": "^11.0.4",
     "ws": "^8.23.0"
   },
