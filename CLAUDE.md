@@ -14,10 +14,10 @@
 
 ```bash
 npm test                                   # node --test test/*.test.cjs (Node 22, .nvmrc; no deps to install)
-cd studio && npm ci && npm run build && npm test
+cd studio && npm ci && npm run lint && npm run build && npm test
 ```
 
-`studio/` (Frontier Studio) is a separate package with its own lockfile. `npm run lint` in `studio/` currently fails, so CI skips it.
+`studio/` (Frontier Studio) is a separate package with its own lockfile. CI runs its lint, build and tests.
 
 ## Map
 
@@ -33,4 +33,4 @@ Merging deploys nothing. Release = manual `npm publish`; roll back by publishing
 ## Exceptions to the org repo standards
 
 - npm publishing is manual, not on merge.
-- No lint/format, coverage floor or dependency audit in CI yet.
+- No format check, coverage floor or dependency audit in CI yet; lint runs for `studio/` only.
