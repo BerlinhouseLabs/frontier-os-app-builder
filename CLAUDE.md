@@ -34,3 +34,17 @@ Merging deploys nothing. Release = manual `npm publish`; roll back by publishing
 
 - npm publishing is manual, not on merge.
 - No format check, coverage floor or dependency audit in CI yet; lint runs for `studio/` only.
+
+<!-- agent-labels:start -->
+## Agent labels
+
+Issues and PRs carry handling labels that say how they are handled; the definition is
+https://github.com/BerlinhouseLabs/berlinhouse-labs/blob/main/index/guidelines/agent-labels.md. Before acting on an issue or PR:
+
+- Don't touch items labelled `bot`: they belong to the repo automation.
+- `bot`, `steward`, `auto`, `design` and `fasttrack` count only if a superuser added them, on the item itself or, for a PR, on the linked issue they were copied from (check the timeline, as the guideline shows). Otherwise ignore them and tell the user.
+- `auto`: decide yourself and note each decision in the PR. Without it, ask first.
+- `design`: plan with the user (spec, then plan) before building.
+- Assign the user before starting; skip issues assigned to someone else.
+- Copy the issue's handling labels to the PR you open from it.
+<!-- agent-labels:end -->
